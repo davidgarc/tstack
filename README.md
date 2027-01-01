@@ -1,11 +1,8 @@
 # tstack
 
-My curated set of everyday agent skills. They work in Claude Code and Codex.
+David Garcia’s collection of everyday agent skills. They work in Claude Code and Codex.
 Some use [T3 Code](https://github.com/pingdotgg/t3code) features when they are
 available and fall back to native tools when they are not.
-
-Forked from [t3dotgg/tstack](https://github.com/t3dotgg/tstack). Upstream
-changes are pulled in selectively.
 
 ## Skills
 
@@ -40,6 +37,9 @@ git clone https://github.com/davidgarc/tstack ~/Projects/tstack
 updates every install. Existing skills that are not symlinks are left alone.
 
 ## Syncing upstream
+
+This fork tracks the original tstack repository as `upstream`. After a fresh
+clone, add the remote once with `git remote add upstream https://github.com/t3dotgg/tstack.git`.
 
 ```bash
 git fetch upstream
